@@ -1,6 +1,6 @@
 # Servicio de mensajería distribuida
 
-Proyecto en equipo · 2026
+Proyecto de un equipo de dos personas · 2026
 
 Un sistema de chat sencillo que combina tres formas de comunicación: sockets TCP, ONC-RPC y un servicio web SOAP.
 
@@ -8,7 +8,7 @@ Un sistema de chat sencillo que combina tres formas de comunicación: sockets TC
 
 ## Mi contribución
 
-Es un proyecto en equipo. Mi trabajo incluyó el envío de adjuntos, el registro de operaciones y la integración con SOAP.
+Mi trabajo incluyó el envío de adjuntos, el registro de operaciones y la integración con SOAP.
 
 ## Qué hace
 
@@ -33,7 +33,7 @@ flowchart LR
 
 ## Pruebas
 
-La versión publicada tiene 35 pruebas automáticas. Cubren la entrega, los mensajes pendientes, los clientes simultáneos, la transferencia de archivos, el registro RPC, el servicio SOAP y los datos malintencionados. Es un prototipo local, no un servicio de mensajería para producción.
+La versión publicada tiene 36 pruebas automáticas. Cubren la entrega, los mensajes pendientes, los clientes simultáneos, la transferencia de archivos, el registro RPC, el servicio SOAP y los datos malintencionados. Es un prototipo local, no un servicio de mensajería para producción.
 
 ## Próximos pasos
 
@@ -41,7 +41,7 @@ Añadir autenticación y cifrado. En la versión publicada, las descargas entre 
 
 ## Uso de IA
 
-Usé herramientas de IA como ayuda en mi parte del código y para preparar la versión publicada.
+Usé herramientas de IA como ayuda en mi parte del código. En la versión publicada, el cliente de Python, las funciones de red y las pruebas se escribieron de nuevo, también con ayuda de IA.
 
 ## Tecnologías
 

@@ -1,36 +1,54 @@
 # Hola, soy Daniel Romero
 
-Estudio el último curso de Ingeniería Informática. Desarrollo y evalúo software para problemas reales de negocio. Me interesan sobre todo el desarrollo full-stack, los sistemas distribuidos, la ciberseguridad y la IA aplicada.
+Estudio el último curso de Ingeniería Informática. Desarrollo programas para problemas reales de negocio, sobre todo aplicaciones web y sistemas distribuidos.
 
-**Busco prácticas curriculares de ingeniería de software a partir de febrero de 2027, de hasta siete meses.**
+**Busco prácticas de ingeniería de software a partir de febrero de 2027, de hasta siete meses.** [Escríbeme por LinkedIn](https://www.linkedin.com/in/daniel-romero-chamorro-b75bba204/).
 
-## Proyectos destacados
+## Proyectos con código
 
-| Proyecto | Qué muestra | Tecnologías |
+Se pueden descargar y ejecutar. Todos usan datos ficticios.
+
+| Proyecto | Qué hace | Mi parte |
 |---|---|---|
-| [ERP de gestión empresarial](projects/business-erp.md) | Procesos de negocio, permisos, pruebas y plan de despliegue | Python, Django, PostgreSQL, Docker |
-| [Catálogo comercial interactivo](projects/commercial-catalogue.md) | Frontend, 3D, accesibilidad y rendimiento | Astro, TypeScript, Tailwind CSS, Three.js |
-| [Portal de personal](https://github.com/PatronPercy/staff-portal-demo) | Aplicación web ejecutable: calendario de turnos, reglas de acceso y pruebas automáticas, con datos ficticios | TypeScript, React, Next.js |
-| [Mensajería distribuida](projects/distributed-messaging.md) | Cliente y servidor concurrentes, sockets e integración de servicios | C, Python, ONC-RPC, SOAP |
-| [RehaBlade](projects/rehablade.md) | Interacción en tiempo real y evaluación de usabilidad | Node.js, Socket.IO, Three.js |
-| [Otros proyectos en equipo](projects/other-projects.md) | Aprendizaje automático, pruebas y refactorización | Python, scikit-learn |
+| **[Portal de personal](https://github.com/PatronPercy/staff-portal-demo)**<br>TypeScript, React, Next.js | Turnos, fichajes y documentos de un pequeño negocio, con permisos distintos para el responsable y los empleados. 17 pruebas automáticas | Proyecto individual |
+| **[Mensajería distribuida](https://github.com/PatronPercy/distributed-messaging)**<br>C, Python, Docker<br>[Más detalles](projects/distributed-messaging.md) | Chat con un servidor que atiende a varios usuarios a la vez y guarda los mensajes de quien no está conectado. 36 pruebas automáticas | Equipo de dos: adjuntos, registro de operaciones y servicio SOAP |
+| **[RehaBlade](https://github.com/PatronPercy/rehablade)**<br>Node.js, Socket.IO, Three.js<br>[Más detalles](projects/rehablade.md) | Juego para ejercitar el brazo: el móvil es la espada, y también se juega con el ratón. 12 pruebas automáticas | Equipo de tres: primera versión del mando y de la pantalla de juego |
 
-El ERP y el catálogo son proyectos privados en desarrollo: aquí los describo sin su código. Usé herramientas de IA en todos estos proyectos, para ayudarme a escribir código o dirigiéndolas para construir partes.
+## Proyectos en desarrollo
 
-## Código fuente
+Su código es privado. Cada página explica qué hacen, con capturas.
 
-Proyectos que puedes ejecutar:
+### [ERP de gestión empresarial](projects/business-erp.md)
 
-- [Portal de personal](https://github.com/PatronPercy/staff-portal-demo): prototipo sin terminar que hice con herramientas de IA, adaptado para funcionar en el navegador sin cuenta. 17 pruebas automáticas.
-- [Mensajería distribuida](https://github.com/PatronPercy/distributed-messaging): proyecto en equipo en C y Python, con revisión de seguridad y 35 pruebas automáticas. Se ejecuta con Docker.
-- [RehaBlade](https://github.com/PatronPercy/rehablade): proyecto en equipo al que puedes jugar con el ratón, sin móvil. 12 pruebas automáticas.
+Pedidos, almacén, reparto, facturas y cobros en un solo programa. Tiene 485 pruebas automáticas y todavía no se usa en el negocio.
 
-Los proyectos en equipo se publican con permiso, y cada README indica qué parte hice yo. Todos usan datos ficticios.
+Tecnologías: Python, Django, PostgreSQL, Docker.
+
+[<img src="assets/erp-inicio.png" width="600" alt="Pantalla de inicio del ERP con las tareas del día y los avisos, con datos ficticios">](projects/business-erp.md)
+
+### [Catálogo comercial interactivo](projects/commercial-catalogue.md)
+
+Web para que bares, restaurantes y colegios encuentren un producto y pregunten su precio. Hay una [versión de prueba que puedes visitar](https://distribucionesrogue.distribucionesrogue.workers.dev).
+
+Tecnologías: Astro, TypeScript, Tailwind CSS, Three.js.
+
+[<img src="assets/web-caja-3d.png" width="600" alt="Página del catálogo con una caja de cartón en 3D que se abre al bajar">](projects/commercial-catalogue.md)
+
+También he trabajado en equipo en [aprendizaje automático y en una biblioteca de Python](projects/other-projects.md).
+
+## Cómo uso la IA
+
+He usado herramientas de IA en los tres proyectos con código, en el ERP y en el catálogo. Cada uno explica qué hice yo.
+
+- **ERP y catálogo:** definí los requisitos, coordiné el desarrollo asistido por IA y revisé el resultado.
+- **Portal de personal:** lo hice por mi cuenta, dirigiendo herramientas de IA que me ayudaron a escribir el código.
+- **Proyectos en equipo:** la usé como ayuda en mi parte.
+
+La IA también me ayudó a preparar las versiones públicas.
 
 ## Herramientas
 
-Python, C, JavaScript, TypeScript, SQL, Django, PostgreSQL, Docker, Git, GitHub, OpenMP, Playwright, Claude Code y Codex.
-
-## Contacto
-
-[Conecta conmigo en LinkedIn](https://www.linkedin.com/in/daniel-romero-chamorro-b75bba204/).
+- **Lenguajes:** Python, TypeScript, JavaScript, C.
+- **Web:** Django, React, Next.js, Astro, Node.js, Three.js.
+- **Datos y pruebas:** PostgreSQL, scikit-learn, pytest.
+- **Entorno:** Git, GitHub, Docker, Claude Code.

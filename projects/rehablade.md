@@ -1,37 +1,30 @@
 # RehaBlade: rehabilitación del brazo como juego en dos pantallas
 
-Proyecto en equipo · 2026 · prototipo evaluado con usuarios
+Proyecto de un equipo de tres personas · 2026 · prototipo
 
-El jugador sujeta el móvil como si fuera una espada y corta esferas en una pantalla más grande. El movimiento del móvil y el seguimiento de la postura con la webcam controlan el juego; la voz y la vibración completan la interacción.
+El jugador sujeta el móvil como si fuera una espada y corta esferas en una pantalla más grande. El movimiento del móvil controla el juego y, de forma opcional, la webcam sigue la postura. La voz y la vibración completan la interacción.
 
 **[Código fuente, jugable con el ratón](https://github.com/PatronPercy/rehablade)**
 
 ## Mi contribución
 
-Es un proyecto en equipo. Contribuí a la primera versión del mando móvil y de la pantalla de juego, y participé en la evaluación con usuarios. La integración final del seguimiento con webcam fue un trabajo del equipo.
+Escribí la primera versión del mando móvil y de la pantalla de juego. El servidor, la interfaz, la mayor parte del desarrollo posterior y el seguimiento con webcam los hizo el resto del equipo.
 
 ## Cómo funciona
 
 ```mermaid
 flowchart LR
   P["Móvil: movimiento, voz, vibración"] <--> S[Servidor Node.js]
-  S <--> G["Pantalla: escena 3D, colisiones, postura con webcam"]
+  S <--> G["Pantalla: escena 3D, colisiones, postura con webcam (opcional)"]
 ```
 
 - Tres niveles de dificultad y cuatro tipos de esfera, con distinta fuerza de golpe.
 - Calibración y órdenes de voz en español.
 - El servidor valida y reenvía los eventos; la pantalla de juego contiene las reglas.
 
-## Evaluación con usuarios
+## Estado
 
-Seis adultos sanos hicieron el papel de usuarios en rehabilitación.
-
-- Todos valoraron de forma positiva la usabilidad y la dificultad de los niveles.
-- 5 de 6 notaron que trabajaban las articulaciones previstas.
-- La calibración confundió a la mayoría.
-- Las salas muy luminosas o con reflejos podían interrumpir el seguimiento de la postura.
-
-Una muestra tan pequeña sirve para detectar problemas de usabilidad. No dice nada sobre el efecto terapéutico.
+Es un prototipo, no un producto sanitario. La versión publicada se puede jugar con el ratón y tiene 12 pruebas automáticas. En ella la webcam está apagada salvo que se pida, y no se ha vuelto a probar con un móvil real, la voz ni la webcam.
 
 ## Uso de IA
 
